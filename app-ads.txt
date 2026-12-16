@@ -1,0 +1,4 @@
+# app-ads.txt for goktugserin.com (Authorized Sellers for Apps). One file at the domain root for every app of this developer.
+# Publisher id from the AdMob console. After each deploy, wait about 24 h and check the app-ads.txt status in AdMob. Line format from Google's AdMob guide
+# https://developers.google.com/admob/ios/app-ads (search snippet; the page itself was not reachable from the build machine).
+google.com, pub-8688481895023232, DIRECT, f08c47fec0942fa0
