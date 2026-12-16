@@ -15,13 +15,15 @@
   <p>Sedef Koyu (iPhone app)</p>
 </div></header>
 <main>
-  <p class="updated">Last updated: December 15, 2026</p>
+  <p class="updated">Last updated: December 16, 2026</p>
 
   <div class="card">
     <h2 class="m0">In short</h2>
     <ul>
-      <li>No account, no server of ours. Your game progress is stored only on your phone.</li>
-      <li>We do not collect, see or sell any personal data. We have no analytics or ad-tracking tool of our own.</li>
+      <li>No account and no game server. Your game progress is stored only on your phone. The game checks our website for updates; that
+        request carries no identifier or game data (section 6).</li>
+      <li>We do not collect or sell personal data, and we see none unless you email us. We have no analytics or ad-tracking tool of
+        our own.</li>
       <li>Ads are shown by <strong>Google AdMob</strong>. They are requested as non-personalised ads, and the app never asks for
         tracking permission (App Tracking Transparency). Google collects the data listed below to show and measure ads.</li>
       <li>Purchases are processed by <strong>Apple</strong>. We never see payment or account details.</li>
@@ -50,16 +52,20 @@
     <li>No tracking permission prompt is shown; the advertising identifier (IDFA) is not used.</li>
     <li>Ad content is capped for everyone at Google's lowest level, <strong>"G" (general audiences)</strong>.</li>
   </ul>
+  <p>The game starts Google's ad and consent tools only when ads can be shown: after level 1-3, and never once it knows you own the
+    Ad-free Pack. When they start, Google's consent tool (User Messaging Platform) asks Google's servers whether a consent form is
+    required where you are; Google estimates your country from your IP address for this. Your consent choice is stored on your phone.</p>
   <p>Google may collect the following data to show ads, limit how often they show, measure them, prevent abuse and improve its
     service:</p>
   <table>
     <tr><th>Data</th><th>Example</th></tr>
     <tr><td>Coarse location</td><td>Country or city level derived from the IP address (not precise location)</td></tr>
-    <tr><td>Device identifier</td><td>A device ID specific to this app's developer (IDFV)</td></tr>
+    <tr><td>Device identifier</td><td>An identifier limited to this app or its developer (not the advertising identifier, IDFA)</td></tr>
     <tr><td>Product interaction and advertising data</td><td>Which ad was shown and whether it was tapped</td></tr>
-    <tr><td>Diagnostics</td><td>Crash and performance logs of the ads SDK</td></tr>
+    <tr><td>Diagnostics</td><td>Crash logs, performance data (such as launch time) and other technical diagnostics of Google's SDKs</td></tr>
   </table>
-  <p>Google collects and processes this data; we do not see it. Details:
+  <p>Google collects and processes this data; it is not sent to us. Our AdMob account shows us only aggregated reports, such as how
+    many ads were shown per country. Details:
     <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
     <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
   <p><strong>Consent and choices:</strong> where the law requires it, Google's consent form is shown on the title screen before the first ad can appear (ads start
@@ -70,8 +76,9 @@
   <h2>4. Age check</h2>
   <p>Where the law requires it, the game uses Apple's Declared Age Range feature to ask iOS for an <strong>age range</strong> only; it
     never asks for or sees your date of birth, and sharing is up to you. The result is used only on the device: for a child or teen
-    user, Google's "child-directed" or "under the age of consent" flags are added to ad requests, and if nothing is shared the most
-    protective setting is used. The age range itself is never sent to us or to Google; only these flags go with ad requests.</p>
+    user, Google's "child-directed" or "under the age of consent" flags are added to ad requests and to the consent check, and if nothing
+    is shared the most protective setting is used. The age range itself is never sent to us or to Google; only these flags go to
+    Google.</p>
 
   <h2>5. Purchases</h2>
   <p>Purchases are made through the Apple App Store; Apple processes the payment and your Apple Account
@@ -79,21 +86,37 @@
     information from Apple's StoreKit (product and transaction number) on the device only and writes it into the save. It is not sent
     to us.</p>
 
-  <h2>6. What we do not collect</h2>
+  <h2>6. Update check and our website</h2>
+  <p>When the game starts, and again when you return to it after six hours or more, it downloads a small file from our website
+    (<code>goktugserin.com/sedefkoyu/config.json</code>). The file
+    holds only version numbers, and sometimes a short notice; it tells the game whether an update is available or required, or whether a short notice should be shown. The request
+    carries no identifier, account or game data and no cookies. As with any web request, your IP address and basic technical details
+    (such as the app build, iOS version and preferred language) reach our website host, GitHub Pages (GitHub, Inc.), which logs IP addresses for security purposes;
+    we do not receive these logs. If the file cannot be loaded, nothing is shown and you play as usual. The privacy and support pages
+    you open from the game are served the same way, in Safari (<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>).</p>
+  <p><strong>Third parties:</strong> the only third parties that receive data through the game are Google (ads and consent, section
+    3), Apple (purchases, section 5) and our website host (this section); emails to us pass through Cloudflare Email Routing
+    (section 7). Each provides the same or equal protection of user data as described in this policy and as required by the App
+    Store Review Guidelines.</p>
+
+  <h2>7. What we do not collect</h2>
   <p>Your name, email address, phone number, contacts, photos, camera, microphone, precise location, health or payment details are
     not collected. The game has no account, chat or user content. We have no analytics or crash-reporting tool of our own.</p>
-  <p>If you email us, we use your address and message only to reply to you, and delete them on request.</p>
+  <p>If you email us, your message reaches our mailbox through Cloudflare Email Routing (Cloudflare, Inc.). We use your address and
+    message only to reply to you, keep them only as long as needed for that, and delete them on request.</p>
 
-  <h2>7. Children</h2>
+  <h2>8. Children</h2>
   <p>The game is rated 9+ on the App Store and is not made for young children. We do not knowingly collect personal data from children; for ads, sections 3 and 4
     apply.</p>
 
-  <h2>8. Your rights</h2>
-  <p>We hold no data about you on any server, so there is nothing for us to delete or hand over; the data on your device is deleted
-    when you delete the app. For data collected by Google, use the choices on Google's pages above. Any question:
+  <h2>9. Your rights</h2>
+  <p>Apart from emails you send us, we hold no data about you, so there is nothing else for us to delete or hand over. The data on
+    your device is deleted when you delete the app, and your game progress also with <em>Settings → Reset progress</em>. For data
+    collected by Google, use the choices on Google's pages above; how long Google keeps it: <a href="https://policies.google.com/technologies/retention">How Google retains
+    data</a>. Any question:
     <a href="mailto:destek@goktugserin.com">destek@goktugserin.com</a></p>
 
-  <h2>9. Changes</h2>
+  <h2>10. Changes</h2>
   <p>If this policy changes, this page is updated and the date at the top changes.</p>
 </main>
 <footer>© 2026 Goktug Serin · <a href="/sedefkoyu/support/">Support</a> · <a href="/sedefkoyu/gizlilik/" lang="tr">Türkçe</a></footer>
