@@ -1,0 +1,10 @@
+{
+  "_about": "Written by surum_takip.py. first_seen: when the hourly job first saw the version live on the App Store; minimum follows grace_hours later. minimum_os: the iOS that version needs. first_seen null: seeded by hand, replaced by what the App Store says once the version is seen.",
+  "versions": {
+    "1.0.0": {
+      "first_seen": null,
+      "minimum_os": "16.0",
+      "note": "seeded 2026-12-18: the App Store gives minimumOsVersion 16.0 for 1.0.0 (build 4)"
+    }
+  }
+}
