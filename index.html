@@ -4,90 +4,166 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Goktug Serin: uygulamalar ve oyunlar / apps and games</title>
-<meta name="description" content="Goktug Serin, bağımsız uygulama ve oyun geliştirici. Independent app and game developer.">
-<link rel="stylesheet" href="/style.css">
+<meta name="description" content="iPhone için küçük uygulamalar ve oyunlar: Ülke Bul, Nöbetçi Eczane Ara, Deprem Bildirimi TR, Sedef Koyu, Kesinti Takip, Namaz Vakti. Small apps and games for iPhone, by Goktug Serin.">
+<meta name="theme-color" content="#f3fbfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#062536" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://goktugserin.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f0a63a' d='M12 4h8l2 7 8 14H2l8-14z'/%3E%3Cpath fill='%23fff3d6' stroke='%23f0a63a' d='M10 25a6 6 0 0 0 12 0z'/%3E%3C/svg%3E">
+<!-- Made by a script from the list of the apps: whatever is changed here by hand is gone after its next run. -->
+<style>
+:root{color-scheme:light dark;--bg:#f3fbfd;--fg:#08304a;--soft:#3d6479;--line:#cfe7ef;--under:#9cc3d2;--link:#0f6e96;--tag:#dcf0f7;--desk:#08304a;--shade:#f0a63a;--mouth:#c27a22;--bulb:#ffeccb;--ring:rgba(8,48,74,.10);--drop:0 1px 2px rgba(8,48,74,.14),0 5px 14px rgba(8,48,74,.12)}
+@media (prefers-color-scheme:dark){:root{--bg:#062536;--fg:#e6f7fc;--soft:#a9cbd8;--line:#17475d;--under:#3e7189;--link:#8edcec;--tag:#0f4058;--desk:#6d93a6;--shade:#f3b04c;--mouth:#ffe7bd;--bulb:#fff6dd;--ring:rgba(230,247,252,.16);--drop:none}}
+*{box-sizing:border-box}
+html{font-size:106.25%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@supports (-webkit-touch-callout:none){html{font:-apple-system-body}}
+body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--fg);font:1rem/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-wrap:break-word}
+h1,h2,h3,p,ul{margin:0;padding:0}
+p{text-wrap:pretty}
+h1,h2,h3{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:-.01em}
+ul{list-style:none}
+a{color:var(--link);text-decoration-color:var(--under);text-underline-offset:.22em}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:4px}
+.in{max-width:1060px;margin:0 auto;padding:0 20px}
+.e{color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;margin-right:-10px;padding-top:6px;font-size:.88rem}
+nav span{scroll-margin-top:99vh}
+nav a{display:block;padding:11px 10px;color:var(--soft);text-decoration:none}
+nav a:hover{text-decoration:underline}
+nav :target a{color:var(--fg);font-weight:600}
+.desk{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2px solid var(--desk)}
+h1{position:relative;font-size:min(15vw,4.9rem);line-height:.96;letter-spacing:-.022em;padding-bottom:.22em}
+.lamp{flex:none;width:min(31vw,172px);height:auto;overflow:visible;margin-right:1.5%}
+.shade{fill:var(--shade)}.mouth{fill:var(--mouth)}.bulb{fill:var(--bulb)}
+.light{display:none}
+.hello{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:22px 0 6px;font-size:1.1rem;line-height:1.45}
+.mail a{display:inline-block;max-width:100%;margin:-3px 0;padding:9px 0}
+/* The gap between the two languages is a space, so that a long heading can break there. */
+.about{padding:34px 0 12px;word-spacing:.3rem}
+h2{display:inline;font-size:min(1.6rem,12vw);line-height:1.2;word-spacing:0}
+h2.e{font-weight:400}
+small{display:block;padding-top:2px;font:.88rem/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:0}
+.app{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 16px;padding:20px 0 10px;border-top:1px solid var(--line)}
+.app>div{grid-column:2}
+.icon{grid-column:1;grid-row:1/span 3;align-self:start;font-size:12.5px;line-height:1;font-weight:600;text-align:center;text-decoration:none}
+.icon img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:22.5%;box-shadow:0 0 0 1px var(--ring),var(--drop)}
+.icon span{display:block;margin-top:10px;padding:7px 0;border-radius:99px;background:var(--tag)}
+.icon.e{display:none;color:var(--link)}
+h3{font-size:min(1.28rem,9.6vw);line-height:1.22}
+h3 a{padding:9px 0;color:inherit;text-decoration:none}
+h3 a:hover{text-decoration:underline;text-decoration-thickness:1px}
+h3+p{padding-top:3px}
+div.e h3{padding-top:8px;font-size:1.05rem}
+.same+p{padding-top:6px}
+.go,.go p{display:flex;flex-wrap:wrap;gap:0 .95em}
+.go{padding:5px 0 2px;font-size:.88rem}
+.go span{padding:6px 0}
+/* 44 pixels for a finger, without room of its own: what the padding adds, the margin takes back. */
+.go a{margin:-5px -.47em;padding:11px .47em}
+.go .t a{color:inherit}
+.go .e a{color:var(--soft)}
+footer{padding-top:34px!important;padding-bottom:64px!important}
+@media (prefers-color-scheme:dark){.light{display:block}}
+@media (max-width:759px){body:not(:has(#en:target)) .same{display:none}}
+@media (min-width:760px){
+.in{padding:0 32px}
+.hello,.about,.app{display:grid;grid-template-columns:92px minmax(0,1fr) minmax(0,1fr);gap:0 36px}
+.t,.mail,.app>.t{grid-column:2}.e,.app>.e{grid-column:3}
+.hello{padding-top:30px}
+.about{padding:52px 0 16px}
+.app{grid-template-rows:auto 1fr;padding:28px 0 18px}
+.app>.icon{grid-column:1;grid-row:1/span 2;font-size:14px}
+div.t,div.e{grid-row:1}
+div.e h3{padding:0;font-size:1.28rem}
+.same+p{padding-top:3px}
+.go{display:contents;font-size:1rem}
+.go p{grid-row:2;align-self:start;padding-top:8px;font-size:.88rem}
+}
+/* One language alone: #tr or #en in the address. A browser that is too old for :has() goes on showing both. */
+body:has(#en:target) .t,body:has(#tr:target) .e{display:none}
+body:has(#en:target) .e,body:has(#en:target) .go a{color:inherit}
+body:has(#en:target) .icon.e{display:block;color:var(--link)}
+body:has(#en:target) div.e h3{padding:0;font-size:1.28rem}
+body:has(#en:target) h2.e{font-weight:600}
+@media (min-width:760px){body:has(nav :target) :is(.t,.e):not(.icon){grid-column:2/-1}}
+</style>
 </head>
 <body>
-<header class="top"><div class="in">
-  <h1>Goktug Serin</h1>
-  <p>Bağımsız uygulama ve oyun geliştirici · Independent app and game developer</p>
-</div></header>
-<main>
-  <div class="card game">
-    <img src="/sedefkoyu/icon-256.png" alt="Sedef Koyu · Pearl Cove" width="96" height="96">
-    <div>
-      <h2 class="m0">Sedef Koyu · Pearl Cove</h2>
-      <p class="my4">Balıkları besle, koyu koru. · Feed fish, guard your cove.</p>
-      <p class="muted m0">iPhone · <a href="https://apps.apple.com/tr/app/id6848061252">App Store'da</a> · On the App Store</p>
-      <p class="mt6"><a href="/sedefkoyu/">Oyunun sayfası / Game page</a> ·
-        <a href="/sedefkoyu/gizlilik/">Gizlilik</a> / <a href="/sedefkoyu/privacy/">Privacy</a> ·
-        <a href="/sedefkoyu/destek/">Destek</a> / <a href="/sedefkoyu/support/">Support</a></p>
-    </div>
-  </div>
-  <div class="card game">
-    <img src="https://goktugserin96.github.io/nobetci-eczane-ara/icon.png" alt="Nöbetçi Eczane Ara" width="96" height="96">
-    <div>
-      <h2 class="m0">Nöbetçi Eczane Ara</h2>
-      <p class="my4">Bugün nöbetçi olan eczaneleri haritada ve listede gösterir, en yakınını bulur; tek dokunuşla arayabilir ya da yol tarifi alabilirsin.
-        · Shows today's on-duty pharmacies in Türkiye on a map and in a list; call or get directions with one tap.</p>
-      <p class="muted m0">iPhone · <a href="https://apps.apple.com/tr/app/id6789538952">App Store'da</a> · On the App Store</p>
-      <p class="mt6"><a href="https://goktugserin96.github.io/nobetci-eczane-ara/">Destek</a> ·
-        <a href="https://goktugserin96.github.io/nobetci-eczane-ara/gizlilik.html">Gizlilik</a> ·
-        <a href="https://goktugserin96.github.io/nobetci-eczane-ara/kosullar.html">Kullanım Koşulları</a> (Türkçe)</p>
-    </div>
-  </div>
-  <div class="card game">
-    <img src="https://goktugserin96.github.io/namaz-vakti-destek/icon.png" alt="Namaz Vakti" width="96" height="96">
-    <div>
-      <h2 class="m0">Namaz Vakti</h2>
-      <p class="my4">Namaz vakitleri, imsakiye, kıble, dinî günler ve zikirmatik; vakte bakmak için reklam beklenmez.
-        · Prayer times for Türkiye, monthly timetable, qibla, holy days and a tasbih counter; no full-screen ads.</p>
-      <p class="muted m0">iPhone · <a href="https://apps.apple.com/tr/app/id6796658533">App Store'da</a> · On the App Store</p>
-      <p class="mt6"><a href="https://goktugserin96.github.io/namaz-vakti-destek/">Destek</a> ·
-        <a href="https://goktugserin96.github.io/namaz-vakti-destek/gizlilik.html">Gizlilik</a> /
-        <a href="https://goktugserin96.github.io/namaz-vakti-destek/privacy.html">Privacy</a></p>
-    </div>
-  </div>
-  <div class="card game">
-    <img src="/kesinti/icon-256.png" alt="Kesinti Takip" width="96" height="96">
-    <div>
-      <h2 class="m0">Kesinti Takip</h2>
-      <p class="my4">Elektrik ve su kesintileri mahalle mahalle; planlı kesinti başlamadan önce hatırlatır.
-        · Power and water outages in Türkiye, neighbourhood by neighbourhood, with a reminder before a planned one starts.</p>
-      <p class="muted m0">iPhone · <a href="https://apps.apple.com/tr/app/id6796657872">App Store'da</a> · On the App Store</p>
-      <p class="mt6"><a href="/kesinti/">Uygulamanın sayfası</a> ·
-        <a href="https://goktugserin96.github.io/kesinti-takip-destek/">Destek / Support</a> ·
-        <a href="https://goktugserin96.github.io/kesinti-takip-destek/gizlilik.html">Gizlilik</a> /
-        <a href="https://goktugserin96.github.io/kesinti-takip-destek/privacy.html">Privacy</a></p>
-    </div>
-  </div>
-  <div class="card game">
-    <img src="https://goktugserin96.github.io/deprem-bildirimi-destek/icon.png" alt="Deprem Bildirimi TR" width="96" height="96">
-    <div>
-      <h2 class="m0">Deprem Bildirimi TR</h2>
-      <p class="my4">Türkiye ve yakın çevresindeki son depremler haritada ve listede, senin seçtiğin büyüklükte bildirimle. Veri: AFAD.
-        · Recent earthquakes in and around Türkiye on a map and in a list, with the alerts you choose. Data: AFAD.</p>
-      <p class="muted m0">iPhone · <a href="https://apps.apple.com/tr/app/id6796667771">App Store'da</a> · On the App Store</p>
-      <p class="mt6"><a href="https://goktugserin96.github.io/deprem-bildirimi-destek/">Destek / Support</a> ·
-        <a href="https://goktugserin96.github.io/deprem-bildirimi-destek/gizlilik.html">Gizlilik</a> /
-        <a href="https://goktugserin96.github.io/deprem-bildirimi-destek/privacy.html">Privacy</a></p>
-    </div>
-  </div>
-  <div class="card game">
-    <img src="https://goktugserin96.github.io/country-finder-destek/icon.png" alt="Ülke Bul" width="96" height="96">
-    <div>
-      <h2 class="m0">Ülke Bul · Country Finder Game</h2>
-      <p class="my4">Her gün yeni bir gizli ülke ve başkent: mesafe ve yön ipuçlarıyla bul, pasaportunu doldur, arkadaşınla düello yap.
-        · A new mystery country and capital every day: close in with distance and direction clues, fill your passport, duel a friend.</p>
-      <p class="muted m0">iPhone · <a href="https://apps.apple.com/tr/app/id6798338988">App Store'da</a> · On the App Store</p>
-      <p class="mt6"><a href="https://goktugserin96.github.io/country-finder-destek/">Destek / Support</a> ·
-        <a href="https://goktugserin96.github.io/country-finder-destek/gizlilik.html">Gizlilik</a> /
-        <a href="https://goktugserin96.github.io/country-finder-destek/privacy.html">Privacy</a></p>
-    </div>
-  </div>
-  <h2>İletişim · Contact</h2>
-  <p><a href="mailto:destek@goktugserin.com">destek@goktugserin.com</a></p>
+<header class="in">
+<nav aria-label="Dil / Language"><span id="tr"><a href="#tr">Türkçe</a></span><span id="en" lang="en"><a href="#en">English</a></span></nav>
+<div class="desk"><h1>Goktug Serin</h1><svg class="lamp" viewBox="0 0 150 170" aria-hidden="true" focusable="false">
+<defs><radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="60" cy="68" r="440"><stop offset="0" stop-color="#ffe0ae" stop-opacity=".66"/><stop offset=".06" stop-color="#ffc67c" stop-opacity=".48"/><stop offset=".17" stop-color="#ffb963" stop-opacity=".3"/><stop offset=".33" stop-color="#ffb259" stop-opacity=".175"/><stop offset=".54" stop-color="#ffad52" stop-opacity=".085"/><stop offset=".78" stop-color="#ffad52" stop-opacity=".03"/><stop offset="1" stop-color="#ffad52" stop-opacity="0"/></radialGradient><filter id="soft" filterUnits="userSpaceOnUse" x="-460" y="20" width="620" height="150"><feGaussianBlur stdDeviation="3.500"/></filter></defs>
+<path class="light" fill="url(#glow)" filter="url(#soft)" d="M44 52-440 158V190H96L84 82Z"/>
+<path fill="none" stroke="currentColor" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round" d="M118 163 134 99 77 47"/>
+<path fill="currentColor" d="M90 170c0-6 7-10 28-10s28 4 28 10z"/>
+<circle fill="currentColor" cx="134" cy="99" r="5"/>
+<g transform="translate(74 49) rotate(35)"><rect class="shade" x="-5.500" y="-19" width="11" height="10" rx="4"/><path class="shade" d="M-9-11h18c2 0 3 1 3.500 3 3 13 8 20 14.500 28.500h-54C-20.500 12-15.500 5-12.500-8c.5-2 1.500-3 3.500-3z"/><ellipse class="mouth" cy="20.500" rx="27" ry="6"/><path class="bulb" d="M-9 20a9 9 0 0 0 18 0c0 2.500-18 2.500-18 0z"/></g>
+</svg></div>
+<div class="hello">
+<p class="t">iPhone için küçük uygulamalar ve oyunlar yapıyorum. Hepsi ücretsiz ve reklamlı, hiçbiri hesap istemez.</p>
+<p class="e" lang="en">I make small apps and games for iPhone. They are all free, with ads, and none asks for an account.</p>
+</div>
+</header>
+<main class="in">
+<section>
+<div class="about"><h2 class="t">Oyunlar</h2> <h2 class="e" lang="en">Games</h2></div>
+<ul role="list">
+<li class="app">
+<a class="icon t" href="https://apps.apple.com/tr/app/id6798338988?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/ulkebul.png" alt="" width="92" height="92"><span>App Store</span></a>
+<a class="icon e" href="https://apps.apple.com/app/id6798338988?pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/ulkebul.png" alt="" width="92" height="92"><span>App Store</span></a>
+<div class="t"><h3><a href="https://apps.apple.com/tr/app/id6798338988?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" aria-label="Ülke Bul, App Store">Ülke Bul</a></h3><p>Bugünün gizli ülkesini altı tahminde bulabilir misin?</p></div>
+<div class="e" lang="en"><h3><a href="https://apps.apple.com/app/id6798338988?pt=129150588&amp;ct=site&amp;mt=8" aria-label="Country Finder, App Store">Country Finder</a></h3><p>Can you find today&#x27;s hidden country in six guesses?</p></div>
+<div class="go"><p class="t"><a href="https://goktugserin96.github.io/country-finder-destek/">Destek</a> <a href="https://goktugserin96.github.io/country-finder-destek/gizlilik.html">Gizlilik</a></p><p class="e" lang="en"><a href="https://goktugserin96.github.io/country-finder-destek/">Support</a> <a href="https://goktugserin96.github.io/country-finder-destek/privacy.html">Privacy</a></p></div>
+</li>
+<li class="app">
+<a class="icon t" href="https://apps.apple.com/tr/app/id6848061252?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/sedefkoyu.png" alt="" width="92" height="92"><span>App Store</span></a>
+<a class="icon e" href="https://apps.apple.com/app/id6848061252?pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/sedefkoyu.png" alt="" width="92" height="92"><span>App Store</span></a>
+<div class="t"><h3><a href="https://apps.apple.com/tr/app/id6848061252?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" aria-label="Sedef Koyu, App Store">Sedef Koyu</a></h3><p>Balıkları sen besle, paraları gözlüklü ahtapot toplasın.</p></div>
+<div class="e" lang="en"><h3><a href="https://apps.apple.com/app/id6848061252?pt=129150588&amp;ct=site&amp;mt=8" aria-label="Pearl Cove, App Store">Pearl Cove</a></h3><p>You feed the fish, an octopus in glasses picks up the coins.</p></div>
+<div class="go"><p class="t"><a href="/sedefkoyu/">Sayfası</a> <a href="/sedefkoyu/destek/">Destek</a> <a href="/sedefkoyu/gizlilik/">Gizlilik</a></p><p class="e" lang="en"><a href="/sedefkoyu/">Page</a> <a href="/sedefkoyu/support/">Support</a> <a href="/sedefkoyu/privacy/">Privacy</a></p></div>
+</li>
+</ul>
+</section>
+<section>
+<div class="about"><h2 class="t">Uygulamalar</h2> <h2 class="e" lang="en">Apps <small>for life in Türkiye, in Turkish</small></h2></div>
+<ul role="list">
+<li class="app">
+<a class="icon t" href="https://apps.apple.com/tr/app/id6789538952?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/eczane.png" alt="" width="92" height="92"><span>App Store</span></a>
+<a class="icon e" href="https://apps.apple.com/tr/app/id6789538952?pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/eczane.png" alt="" width="92" height="92"><span>App Store</span></a>
+<div class="t"><h3><a href="https://apps.apple.com/tr/app/id6789538952?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" aria-label="Nöbetçi Eczane Ara, App Store">Nöbetçi Eczane Ara</a></h3><p>Gece üçte açık olan en yakın eczaneyi haritada gösterir.</p></div>
+<div class="e" lang="en"><h3 class="same" lang="tr"><a href="https://apps.apple.com/tr/app/id6789538952?pt=129150588&amp;ct=site&amp;mt=8" aria-label="Nöbetçi Eczane Ara, App Store">Nöbetçi Eczane Ara</a></h3><p>Shows the nearest pharmacy open at 3 a.m. on a map.</p></div>
+<div class="go"><p class="t"><a href="https://goktugserin96.github.io/nobetci-eczane-ara/">Destek</a> <a href="https://goktugserin96.github.io/nobetci-eczane-ara/gizlilik.html">Gizlilik</a> <a href="https://goktugserin96.github.io/nobetci-eczane-ara/kosullar.html">Koşullar</a></p><p class="e same" lang="en"><a href="https://goktugserin96.github.io/nobetci-eczane-ara/" hreflang="tr">Support</a> <a href="https://goktugserin96.github.io/nobetci-eczane-ara/gizlilik.html" hreflang="tr">Privacy</a> <a href="https://goktugserin96.github.io/nobetci-eczane-ara/kosullar.html" hreflang="tr">Terms</a> <span>in Turkish</span></p></div>
+</li>
+<li class="app">
+<a class="icon t" href="https://apps.apple.com/tr/app/id6796667771?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/deprem.png" alt="" width="92" height="92"><span>App Store</span></a>
+<a class="icon e" href="https://apps.apple.com/app/id6796667771?pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/deprem.png" alt="" width="92" height="92"><span>App Store</span></a>
+<div class="t"><h3><a href="https://apps.apple.com/tr/app/id6796667771?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" aria-label="Deprem Bildirimi TR, App Store">Deprem Bildirimi TR</a></h3><p>Az önce sallandıysan depremin yerini ve büyüklüğünü söyler.</p></div>
+<div class="e" lang="en"><h3 class="same" lang="tr"><a href="https://apps.apple.com/app/id6796667771?pt=129150588&amp;ct=site&amp;mt=8" aria-label="Deprem Bildirimi TR, App Store">Deprem Bildirimi TR</a></h3><p>If the ground just shook, it says where and how strongly.</p></div>
+<div class="go"><p class="t"><a href="https://goktugserin96.github.io/deprem-bildirimi-destek/">Destek</a> <a href="https://goktugserin96.github.io/deprem-bildirimi-destek/gizlilik.html">Gizlilik</a></p><p class="e" lang="en"><a href="https://goktugserin96.github.io/deprem-bildirimi-destek/">Support</a> <a href="https://goktugserin96.github.io/deprem-bildirimi-destek/privacy.html">Privacy</a></p></div>
+</li>
+<li class="app">
+<a class="icon t" href="https://apps.apple.com/tr/app/id6796657872?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/kesinti.png" alt="" width="92" height="92"><span>App Store</span></a>
+<a class="icon e" href="https://apps.apple.com/tr/app/id6796657872?pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/kesinti.png" alt="" width="92" height="92"><span>App Store</span></a>
+<div class="t"><h3><a href="https://apps.apple.com/tr/app/id6796657872?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" aria-label="Kesinti Takip, App Store">Kesinti Takip</a></h3><p>Çoğu ilde elektrik ya da su kesilmeden önce haber verir.</p></div>
+<div class="e" lang="en"><h3 class="same" lang="tr"><a href="https://apps.apple.com/tr/app/id6796657872?pt=129150588&amp;ct=site&amp;mt=8" aria-label="Kesinti Takip, App Store">Kesinti Takip</a></h3><p>Warns you before a power or water cut, in most of Türkiye.</p></div>
+<div class="go"><p class="t"><a href="/kesinti/">Sayfası</a> <a href="https://goktugserin96.github.io/kesinti-takip-destek/">Destek</a> <a href="https://goktugserin96.github.io/kesinti-takip-destek/gizlilik.html">Gizlilik</a></p><p class="e" lang="en"><a href="https://goktugserin96.github.io/kesinti-takip-destek/">Support</a> <a href="https://goktugserin96.github.io/kesinti-takip-destek/privacy.html">Privacy</a></p></div>
+</li>
+<li class="app">
+<a class="icon t" href="https://apps.apple.com/tr/app/id6796658533?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/namaz.png" alt="" width="92" height="92"><span>App Store</span></a>
+<a class="icon e" href="https://apps.apple.com/app/id6796658533?pt=129150588&amp;ct=site&amp;mt=8" tabindex="-1" aria-hidden="true"><img src="icons/namaz.png" alt="" width="92" height="92"><span>App Store</span></a>
+<div class="t"><h3><a href="https://apps.apple.com/tr/app/id6796658533?l=tr&amp;pt=129150588&amp;ct=site&amp;mt=8" aria-label="Namaz Vakti, App Store">Namaz Vakti</a></h3><p>Sonraki vakte ne kadar kaldığını reklam bekletmeden söyler.</p></div>
+<div class="e" lang="en"><h3 class="same" lang="tr"><a href="https://apps.apple.com/app/id6796658533?pt=129150588&amp;ct=site&amp;mt=8" aria-label="Namaz Vakti, App Store">Namaz Vakti</a></h3><p>Says how long until the next prayer, with no ad to wait for.</p></div>
+<div class="go"><p class="t"><a href="https://goktugserin96.github.io/namaz-vakti-destek/">Destek</a> <a href="https://goktugserin96.github.io/namaz-vakti-destek/gizlilik.html">Gizlilik</a></p><p class="e" lang="en"><a href="https://goktugserin96.github.io/namaz-vakti-destek/">Support</a> <a href="https://goktugserin96.github.io/namaz-vakti-destek/privacy.html">Privacy</a></p></div>
+</li>
+</ul>
+</section>
 </main>
-<footer>© 2026 Goktug Serin</footer>
+<footer class="in">
+<div class="hello">
+<p class="t">Bir sorun, bir hata ya da bir fikir varsa yaz, e-postan doğrudan bana gelir.</p>
+<p class="e" lang="en">A question, a bug or an idea? Write, and your mail comes straight to me.</p>
+<p class="mail"><a href="mailto:destek@goktugserin.com">destek@goktugserin.com</a></p>
+</div>
+</footer>
 </body>
 </html>
