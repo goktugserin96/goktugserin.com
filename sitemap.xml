@@ -26,6 +26,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/kesinti/"/>
   </url>
   <url>
+    <loc>https://goktugserin.com/kutukutukedi/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
     <loc>https://goktugserin.com/namaz/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/namaz/"/>
@@ -66,6 +70,26 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/kesinti/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/kesinti/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/kesinti/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/kutukutukedi/destek/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/kutukutukedi/support/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/kutukutukedi/gizlilik/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/kutukutukedi/privacy/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/kutukutukedi/privacy/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/kutukutukedi/gizlilik/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/kutukutukedi/support/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/kutukutukedi/destek/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/namaz/en/</loc>
