@@ -1,0 +1,16 @@
+# goktugserin.com
+
+> Small apps and games for iPhone by Goktug Serin, an independent developer in Türkiye. All are free with ads; none asks for an account.
+
+- [Country Finder](https://goktugserin.com/ulkebul/en/): Find today's hidden country in six guesses: every guess tells you how far and which way. Flags, capitals, shapes and duels with friends. Free on iPhone.
+- [Ülke Bul](https://goktugserin.com/ulkebul/) (Türkçe): Bugünün gizli ülkesini altı tahminde bul: her tahminde uzaklık, yön ve ipucu. Bayraklar, başkentler, haritalar ve arkadaşınla düello. Ücretsiz iPhone oyunu.
+- [Nöbetçi Eczane](https://goktugserin.com/eczane/en/): At night, on Sundays and on holidays only duty pharmacies are open in Türkiye. How the system works, and an iPhone app that shows the nearest one.
+- [Nöbetçi Eczane](https://goktugserin.com/eczane/) (Türkçe): Gece, pazar günü ya da bayramda açık eczane mi lazım? 81 ilin bugünkü nöbetçi eczaneleri haritada: adres, telefon, yol tarifi. iPhone için ücretsiz.
+- [Deprem Bildirimi TR](https://goktugserin.com/deprem/en/): Did the ground just shake in Türkiye? See where, how strong and how far away, from AFAD's data, and get an alert for your province. Free for iPhone.
+- [Deprem Bildirimi TR](https://goktugserin.com/deprem/) (Türkçe): Az önce sallandın mı? Son depremler haritada: yeri, büyüklüğü, derinliği, sana uzaklığı. İline yakın depremde telefonuna bildirim gelir. Ücretsiz.
+- [Pearl Cove](https://goktugserin.com/sedefkoyu/en/): Feed your fish, watch them grow, scoop up the coins and chase off the creatures from the Rift. 24 levels, 9 fish, 12 helpers. Free and playable offline.
+- [Sedef Koyu](https://goktugserin.com/sedefkoyu/) (Türkçe): Balıklarını besle, büyüt, akçeleri topla, Yarık'tan çıkan yaratıkları kov. 24 bölüm, 9 balık, 12 yardımcı. İnternetsiz oynanan ücretsiz iPhone oyunu.
+- [Kesinti Takip](https://goktugserin.com/kesinti/en/): Is a power or water cut planned in your street in Türkiye? How to check, which number to call, and an iPhone app that warns you before it starts.
+- [Kesinti Takip](https://goktugserin.com/kesinti/) (Türkçe): Elektrikler ne zaman gelecek, sular ne zaman kesilecek? Mahalleni seç, planlı kesinti başlamadan haberin olsun. 53 ilde elektrik, 15 ilde su. Ücretsiz.
+- [Prayer Times Türkiye](https://goktugserin.com/namaz/en/): Turkish prayer times by the method of Diyanet, Ramadan 2027 timetable, qibla compass and Lock Screen countdown. Free for iPhone, never a full-screen ad.
+- [Namaz Vakti](https://goktugserin.com/namaz/) (Türkçe): Sonraki vakte ne kadar kaldı, Ramazan ne zaman başlıyor, kıble ne tarafta? Ezan bildirimi, kilit ekranında geri sayım. Tam ekran reklam yok.
