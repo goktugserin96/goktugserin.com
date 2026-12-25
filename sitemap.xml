@@ -19,6 +19,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/eczane/"/>
   </url>
   <url>
+    <loc>https://goktugserin.com/kackaldi/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/kackaldi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/kackaldi/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/kackaldi/"/>
+  </url>
+  <url>
     <loc>https://goktugserin.com/kesinti/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/kesinti/"/>
@@ -35,6 +42,10 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/namaz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/namaz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/namaz/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/nereyeyeter/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://goktugserin.com/sedefkoyu/</loc>
@@ -63,6 +74,33 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/eczane/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/eczane/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/eczane/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/kackaldi/destek/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/kackaldi/support/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/kackaldi/en/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/kackaldi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/kackaldi/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/kackaldi/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/kackaldi/gizlilik/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/kackaldi/privacy/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/kackaldi/privacy/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/kackaldi/gizlilik/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/kackaldi/support/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/kackaldi/destek/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/kesinti/en/</loc>
@@ -97,6 +135,30 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/namaz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/namaz/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/namaz/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/namaz/yaris/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/nereyeyeter/destek/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/nereyeyeter/support/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/nereyeyeter/gizlilik/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/nereyeyeter/privacy/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/nereyeyeter/privacy/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/nereyeyeter/gizlilik/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/nereyeyeter/support/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/nereyeyeter/destek/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/sedefkoyu/destek/</loc>
