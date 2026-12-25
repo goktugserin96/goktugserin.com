@@ -1,0 +1,2 @@
+/* Written by tool/yarisma_web.py. */
+var QUIZ_DATA = {"block":5,"first":"2026-12-20","days":377,"dayBlock":32,"topics":{"ramazan":"Ramazan ve oruç","gelenek":"Ramazan ve bayram gelenekleri","namaz":"Namaz, ezan ve cami","kuran":"Kur'an bilgisi","siyer":"Peygamberimizin hayatı","peygamberler":"Peygamberler","hac":"Kâbe, hac ve umre","gunler":"Kandiller, bayramlar, takvim","camiler":"Camiler ve sanat","tarih":"İslam tarihi ve bilim","kelimeler":"Kelimeler ve anlamları","ahlak":"İyilik, komşuluk, ahlak","dogru-mu":"Doğru mu, yanlış mı?"}};

@@ -1,0 +1,257 @@
+/* Colours and shapes of the app (lib/core/theme/app_theme.dart), its scheme written out for day and night.
+   Text sizes are in rem, so they follow the reader's own setting; the sides stay in px, so large text keeps its room.
+   Headings, answers and buttons grow only as far as a long word still fits (vw), and a button not so high that it hides the text.
+   Old phones: a line that a browser does not understand is left out, so env(), max() and min() stand after a plain one, and
+   there is a margin and no gap where things would touch. */
+:root {
+  color-scheme: light dark;
+  --ground: #f6f8f7; --card: #fff; --field: #e8eeeb;
+  --ink: #171d1a; --soft: #404944; --line: #bfc9c2; --edge: #707974;
+  --lead: #1a6b52; --on-lead: #fff; --right: #dff1e9; --on-right: #00513c; --mine: #eaf2ef;
+  --sky: #0c7d5f; --sea: #0b5f72; --moon: #f8faf9; --on-moon: #00513c;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #0b1420; --card: #13202f; --field: #1a2b3d;
+    --ink: #dee4df; --soft: #bfc9c2; --line: #33465a; --edge: #89938d;
+    --lead: #8ad6b7; --on-lead: #003828; --right: #10392f; --on-right: #a6f2d2; --mine: #1e303b;
+    --sky: #0f3b34; --sea: #0b1f2e; --moon: #8ad6b7; --on-moon: #003828;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; touch-action: manipulation; }
+/* An iPhone tells the text size of its owner only through this font. On a Mac the same line would make everything smaller. */
+@supports (font: -apple-system-body) {
+  @media (hover: none) and (pointer: coarse) { html { font: -apple-system-body; } }
+}
+body {
+  margin: 0 auto;
+  max-width: 36rem;
+  padding: 0 16px;
+  padding: 0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
+  background: var(--ground);
+  color: var(--ink);
+  font: 1rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-wrap: break-word;
+}
+h1, h2, h3, p, ol, ul, table { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+a { color: var(--lead); }
+:focus-visible { outline: 3px solid var(--lead); outline-offset: 3px; }
+:focus:not(:focus-visible) { outline: none; }
+[tabindex="-1"]:focus { outline: none; }
+.new { pointer-events: none; } /* a view that has only just come: page.js, settle() */
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+header { display: flex; align-items: center; padding: 16px 0; }
+header img { flex: none; margin-right: 10px; }
+h1 { font-size: 1.125rem; font-size: min(1.125rem, 7vw); line-height: 1.25; letter-spacing: -.01em; }
+.question header { display: none; }
+
+button, .button {
+  display: block;
+  width: 100%;
+  min-height: 3.25rem;
+  min-height: min(3.25rem, 72px);
+  padding: .75rem 16px;
+  padding: min(.75rem, 16px) min(16px, 4vw);
+  border: 0;
+  border-radius: 16px;
+  background: var(--lead);
+  color: var(--on-lead);
+  font: inherit;
+  font-size: 1.0625rem;
+  font-size: min(1.0625rem, 9vw);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.button { display: flex; align-items: center; justify-content: center; } /* a link stands in the middle only this way */
+button:active, .button:active { transform: scale(.985); }
+.plain { background: none; color: var(--lead); box-shadow: inset 0 0 0 1.5px var(--line); }
+.word { display: inline-block; width: auto; min-height: 2.75rem; min-height: min(2.75rem, 60px); padding: 0 8px; background: none; color: var(--lead); font-size: 1rem; text-decoration: underline; }
+
+.card { margin-top: 16px; padding: 20px; padding: min(20px, 6vw); border-radius: 24px; background: var(--card); }
+.hero {
+  border-radius: 28px;
+  padding: 22px;
+  padding: min(22px, 6.5vw);
+  background: linear-gradient(150deg, var(--sky), var(--sea));
+  color: #fff;
+  --lead: #fff;
+}
+.hero h2 { font-size: 1.75rem; font-size: min(1.75rem, 11.5vw); line-height: 1.2; letter-spacing: -.015em; }
+.hero h2, .hero p, .card > p, .asked { text-wrap: balance; } /* no single word on the last line; as many lines as before */
+.hero p { margin-top: 8px; font-size: 1rem; font-size: min(1rem, 9vw); }
+.hero button, .hero .button { margin-top: 20px; background: var(--moon); color: var(--on-moon); }
+.hero .plain { margin-top: 10px; background: none; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .45); }
+.hero > button + p { margin-top: 18px; } /* an invitation: from here on it is about the app */
+.hero .word { margin: 0 0 0 -4px; background: none; color: #fff; font-size: inherit; }
+.moon { display: block; width: 72px; height: 72px; margin-bottom: 16px; color: var(--moon); }
+.result .moon { width: 96px; height: 96px; }
+/* It gives way to large text, so that the button below stays on the screen: full size up to 17 px of text, gone from 23 and 29 px on. */
+@supports (width: min(1px, 1px)) {
+  .moon { width: max(0px, min(72px, 276px - 12rem)); height: max(0px, min(72px, 276px - 12rem)); margin-bottom: max(0px, min(16px, 276px - 12rem)); }
+  .result .moon { width: max(0px, min(96px, 232px - 8rem)); height: max(0px, min(96px, 232px - 8rem)); }
+}
+.over { display: block; margin-bottom: 4px; font-size: .75rem; font-size: min(.75rem, 8vw); line-height: 1.4; letter-spacing: .1em; text-transform: uppercase; }
+
+/* One sign for each question: lit when it was known, a ring when it was not */
+.marks { display: flex; flex-wrap: wrap; margin: 6px 0 -4px; }
+.marks i { width: 9px; height: 9px; margin: 0 4px 4px 0; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--edge); }
+.marks .yes { background: var(--lead); box-shadow: none; }
+.hero .marks { margin: 16px 0 -8px; }
+.hero .marks i { width: 16px; height: 16px; margin: 0 8px 8px 0; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .7); }
+.hero .marks .yes { background: var(--moon); box-shadow: none; }
+
+/* Only while the scripts are not here: if they do not come, the page says so by itself. */
+.late { visibility: hidden; animation: late 0s 10s forwards; }
+@keyframes late { to { visibility: visible; } }
+
+/* A question */
+body.question { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+.question main { flex: 1; display: flex; flex-direction: column; padding-top: 14px; }
+.where { display: flex; flex-wrap: wrap; justify-content: space-between; color: var(--lead); font-size: .9375rem; font-size: min(.9375rem, 6vw); font-weight: 600; }
+.where b { margin-right: 16px; color: var(--ink); }
+.steps { display: flex; margin: 10px -2px 20px; }
+.steps li { flex: 1; height: 6px; margin: 0 2px; border-radius: 3px; background: var(--field); }
+.steps .yes { background: var(--lead); }
+.steps .no { background: none; box-shadow: inset 0 0 0 1.5px var(--edge); }
+.steps .now { background: var(--lead); opacity: .38; }
+.asked { font-size: 1.5rem; font-size: min(1.5rem, 10.5vw); line-height: 1.3; letter-spacing: -.01em; }
+.answers { margin-top: 20px; }
+.answers button + button { margin-top: 10px; }
+/* A tile has room for the word that comes under the answer, so nothing jumps after the tap. */
+.answers button {
+  display: flex;
+  align-items: center;
+  min-height: 3.75rem;
+  min-height: min(3.75rem, 100px);
+  padding: 9px 14px;
+  border-radius: 18px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 1.125rem;
+  font-size: min(1.125rem, 9.5vw);
+  font-weight: 500;
+  line-height: 1.25;
+  text-align: left;
+  box-shadow: inset 0 0 0 1.5px var(--line);
+  transition: background-color .25s, color .25s, box-shadow .25s;
+}
+.answers i {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  width: min(2rem, 46px);
+  height: 2rem;
+  height: min(2rem, 46px);
+  margin-right: 12px;
+  border-radius: 50%;
+  background: var(--field);
+  font-size: .9375rem;
+  font-size: min(.9375rem, 22px);
+  font-style: normal;
+  font-weight: 700;
+}
+.answers i:empty { background: none; box-shadow: inset 0 0 0 1.5px var(--edge); }
+.answers button > span { flex: 1; min-width: 0; }
+.answers span span, .answers small { display: block; }
+.answers small { margin-top: 1px; font-size: .8125rem; font-weight: 600; }
+.answers svg { width: 70%; }
+.answers button:disabled { color: var(--soft); cursor: default; transform: none; }
+.answers button.right { background: var(--right); color: var(--on-right); box-shadow: inset 0 0 0 2px var(--lead); font-weight: 700; }
+.answers .right i { background: var(--on-right); color: var(--right); }
+.answers button.mine { color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--edge); }
+@media (hover: hover) { .answers button:enabled:hover { box-shadow: inset 0 0 0 1.5px var(--lead); } }
+.note { margin: 18px 4px 12px; font-size: 1.0625rem; font-size: min(1.0625rem, 12vw); line-height: 1.45; animation: settle .3s ease-out; }
+.note p + p { margin-top: 6px; }
+.note strong { color: var(--lead); font-size: 1.1875rem; font-size: min(1.1875rem, 11.5vw); line-height: 1.3; }
+.note p:first-child { line-height: 1.3; }
+.note small { color: var(--soft); font-size: .84375rem; }
+.onward {
+  position: sticky;
+  bottom: 0;
+  min-height: calc(3.25rem + 24px);
+  min-height: calc(min(3.25rem, 72px) + 24px);
+  margin-top: auto;
+  padding: 10px 0 14px;
+  padding: 10px 0 max(14px, env(safe-area-inset-bottom));
+  background: linear-gradient(to top, var(--ground) 80%, transparent);
+}
+.onward:empty { position: static; }
+@media (min-width: 640px) and (min-height: 700px) {
+  body.question { min-height: 0; padding-top: 24px; }
+  .question main { min-height: 40rem; }
+}
+@keyframes settle { from { opacity: 0; transform: translateY(8px); } }
+
+/* The table */
+table { width: calc(100% + 20px); margin: 0 -10px; border-spacing: 0; }
+caption { padding: 0 10px 8px; text-align: left; font-size: 1.0625rem; font-weight: 700; line-height: 1.3; }
+td, th { padding: 9px 0; font-size: 1rem; font-size: min(1rem, 8vw); font-weight: 600; text-align: left; font-variant-numeric: tabular-nums; }
+td { width: 1%; } /* as narrow as its number: the room belongs to the name */
+td:first-child { padding: 9px 10px; border-radius: 14px 0 0 14px; color: var(--soft); }
+td:last-child { padding: 0 12px; border-radius: 0 14px 14px 0; font-size: 1.375rem; font-size: min(1.375rem, 11vw); font-weight: 700; text-align: right; }
+th { word-break: break-word; } /* a table would become wider for a long name and not divide it */
+.me td, .me th { background: var(--mine); }
+.me th { font-weight: 700; }
+th small { display: block; margin-top: 2px; color: var(--soft); font-size: .84375rem; font-size: min(.84375rem, 6.5vw); font-weight: 400; }
+.card > p { color: var(--soft); font-size: .9375rem; }
+table + p { margin-top: 10px; }
+.card > button, .card > .button { margin-top: 14px; }
+.card > .button + .button { margin-top: 10px; }
+
+/* The name */
+label { display: block; margin-top: 20px; font-weight: 600; }
+input {
+  display: block;
+  width: 100%;
+  min-height: 3.25rem;
+  min-height: min(3.25rem, 72px);
+  margin-top: 6px;
+  padding: 10px 16px;
+  border: 2px solid transparent;
+  border-radius: 16px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.125rem;
+  font-size: min(1.125rem, 9.5vw);
+}
+.hero input:focus { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* The answers once more: the whole card opens them, so the room around the words belongs to the words */
+details.card { padding: 0; }
+summary { padding: 20px; padding: min(20px, 6vw); border-radius: 24px; font-size: 1.0625rem; font-weight: 700; line-height: 1.65; cursor: pointer; }
+.again { margin-top: -20px; padding: 0 20px 20px; padding: 0 min(20px, 6vw) min(20px, 6vw); }
+.again li { display: flex; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--field); }
+.again div + div { flex: 1; min-width: 0; }
+.again .marks { flex: none; margin: 6px 8px 0 0; }
+.again .marks i { width: 12px; height: 12px; }
+.again h3 { font-size: 1rem; font-weight: 600; line-height: 1.35; }
+.again p { margin-top: 5px; color: var(--soft); font-size: .9375rem; line-height: 1.45; }
+.again b { color: var(--lead); font-size: 1rem; }
+.again small { font-size: .84375rem; }
+
+#about { padding: 20px 4px 8px; color: var(--soft); }
+#about h2 { margin-top: 20px; color: var(--ink); font-size: 1.0625rem; line-height: 1.3; }
+#about p { margin-top: 6px; line-height: 1.6; }
+.question #about, .question footer { display: none; }
+footer { padding: 16px 4px 32px; color: var(--soft); font-size: .9375rem; }
+
+@media (min-width: 640px) {
+  header { padding: 28px 0 20px; }
+  .hero { padding: 32px; }
+  .card, summary { padding: 24px 32px; }
+  .again { padding: 0 32px 24px; }
+}
+@media (prefers-reduced-motion: reduce) { :not(.late) { animation: none !important; transition: none !important; } }
