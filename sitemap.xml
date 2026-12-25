@@ -48,11 +48,22 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://goktugserin.com/reklamdaki/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
     <loc>https://goktugserin.com/sedefkoyu/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/sedefkoyu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/sedefkoyu/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/sedefkoyu/en/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/steadystring/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/steadystring/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/steadystring/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/steadystring/en/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/ulkebul/</loc>
@@ -161,6 +172,26 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/nereyeyeter/destek/"/>
   </url>
   <url>
+    <loc>https://goktugserin.com/reklamdaki/destek/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/reklamdaki/support/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/reklamdaki/gizlilik/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/reklamdaki/privacy/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/reklamdaki/privacy/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/reklamdaki/gizlilik/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/reklamdaki/support/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/reklamdaki/destek/"/>
+  </url>
+  <url>
     <loc>https://goktugserin.com/sedefkoyu/destek/</loc>
     <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/sedefkoyu/support/"/>
@@ -186,6 +217,33 @@
     <loc>https://goktugserin.com/sedefkoyu/support/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/sedefkoyu/destek/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/steadystring/destek/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/steadystring/support/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/steadystring/en/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/steadystring/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/steadystring/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/steadystring/en/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/steadystring/gizlilik/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/steadystring/privacy/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/steadystring/privacy/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/steadystring/gizlilik/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/steadystring/support/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/steadystring/destek/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/ulkebul/en/</loc>
