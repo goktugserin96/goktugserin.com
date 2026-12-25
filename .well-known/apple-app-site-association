@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TH5NRAHLAG.com.gsmobil.namaz"],
+        "components": [{ "/": "/namaz/yaris/*" }]
+      }
+    ]
+  }
+}
