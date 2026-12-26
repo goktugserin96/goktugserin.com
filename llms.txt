@@ -14,3 +14,5 @@
 - [Kesinti Takip](https://goktugserin.com/kesinti/) (Türkçe): Elektrikler ne zaman gelecek, sular ne zaman kesilecek? Mahalleni seç, planlı kesinti başlamadan haberin olsun. 53 ilde elektrik, 15 ilde su. Ücretsiz.
 - [Prayer Times Türkiye](https://goktugserin.com/namaz/en/): Turkish prayer times by the method of Diyanet, Ramadan 2027 timetable, qibla compass and Lock Screen countdown. Free for iPhone, never a full-screen ad.
 - [Namaz Vakti](https://goktugserin.com/namaz/) (Türkçe): Sonraki vakte ne kadar kaldı, Ramazan ne zaman başlıyor, kıble ne tarafta? Ezan bildirimi, kilit ekranında geri sayım. Tam ekran reklam yok.
+- [Takdire Kaç Kaldı?](https://goktugserin.com/kackaldi/en/): A Turkish school gives a teşekkür certificate from an average of 70 and a takdir from 85. How the average is counted, and an iPhone app that does it.
+- [Takdire Kaç Kaldı?](https://goktugserin.com/kackaldi/) (Türkçe): Takdir için 85, teşekkür için 70 ortalama gerekir. Puanlarını yaz; ağırlıklı ortalamanı, belgeni ve kaç puan eksik kaldığını hemen gör. 5-12. sınıf.
