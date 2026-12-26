@@ -16,3 +16,4 @@
 - [Namaz Vakti](https://goktugserin.com/namaz/) (Türkçe): Sonraki vakte ne kadar kaldı, Ramazan ne zaman başlıyor, kıble ne tarafta? Ezan bildirimi, kilit ekranında geri sayım. Tam ekran reklam yok.
 - [Takdire Kaç Kaldı?](https://goktugserin.com/kackaldi/en/): A Turkish school gives a teşekkür certificate from an average of 70 and a takdir from 85. How the average is counted, and an iPhone app that does it.
 - [Takdire Kaç Kaldı?](https://goktugserin.com/kackaldi/) (Türkçe): Takdir için 85, teşekkür için 70 ortalama gerekir. Puanlarını yaz; ağırlıklı ortalamanı, belgeni ve kaç puan eksik kaldığını hemen gör. 5-12. sınıf.
+- [Param nereye yeter? Gezi rehberi](https://goktugserin.com/gezi/) (Türkçe): Türkiye'den ve dünyadan iki yüzden fazla yerin kişi başı fiyatı; yol, otel, yemek ve vize içinde. Ay ay nereye gidilir, gün gün plan, vizesiz ülkeler, bütçe hesabı.
