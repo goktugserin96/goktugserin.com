@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://goktugserin.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://goktugserin.com/deprem/</loc>
@@ -45,7 +45,10 @@
   </url>
   <url>
     <loc>https://goktugserin.com/reklamdaki/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/reklamdaki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/reklamdaki/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/reklamdaki/en/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/sedefkoyu/</loc>
@@ -153,22 +156,29 @@
   </url>
   <url>
     <loc>https://goktugserin.com/reklamdaki/destek/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/reklamdaki/support/"/>
   </url>
   <url>
+    <loc>https://goktugserin.com/reklamdaki/en/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/reklamdaki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/reklamdaki/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/reklamdaki/en/"/>
+  </url>
+  <url>
     <loc>https://goktugserin.com/reklamdaki/gizlilik/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/reklamdaki/privacy/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/reklamdaki/privacy/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/reklamdaki/gizlilik/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/reklamdaki/support/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/reklamdaki/destek/"/>
   </url>
   <url>
