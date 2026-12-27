@@ -11,7 +11,7 @@
 - [Steady String](https://goktugserin.com/steadystring/en/): Which string is which note? 47 tunings for guitar, bass, ukulele, violin, saz (bağlama), oud and cümbüş. Tap a string, hear it, match yours by ear.
 - [Steady String](https://goktugserin.com/steadystring/) (Türkçe): Hangi tel hangi nota? Gitar, bağlama (saz), ud, cümbüş, keman ve ukulele için 47 akort düzeni. Tele dokun, sesini duy, kendi telini aynı sese getir.
 - [Pearl Cove](https://goktugserin.com/sedefkoyu/en/): Feed your fish, watch them grow, scoop up the coins and chase off the creatures from the Rift. 24 levels, 9 fish, 12 helpers. Free and playable offline.
-- [Sedef Koyu](https://goktugserin.com/sedefkoyu/) (Türkçe): Balıklarını besle, büyüt, akçeleri topla, Yarık'tan çıkan yaratıkları kov. 24 bölüm, 9 balık, 12 yardımcı. İnternetsiz oynanan ücretsiz iPhone oyunu.
+- [Pearl Cove](https://goktugserin.com/sedefkoyu/) (Türkçe): Balıklarını besle, büyüt, akçeleri topla, Yarık'tan çıkan yaratıkları kov. 24 bölüm, 9 balık, 12 yardımcı. İnternetsiz oynanan ücretsiz iPhone oyunu.
 - [Kesinti Takip](https://goktugserin.com/kesinti/en/): Is a power or water cut planned in your street in Türkiye? How to check, which number to call, and an iPhone app that warns you before it starts.
 - [Kesinti Takip](https://goktugserin.com/kesinti/) (Türkçe): Elektrikler ne zaman gelecek, sular ne zaman kesilecek? Mahalleni seç, planlı kesinti başlamadan haberin olsun. 53 ilde elektrik, 15 ilde su. Ücretsiz.
 - [Prayer Times Türkiye](https://goktugserin.com/namaz/en/): Turkish prayer times by the method of Diyanet, Ramadan 2027 timetable, qibla compass and Lock Screen countdown. Free for iPhone, never a full-screen ad.
