@@ -410,7 +410,7 @@
     var count = set.q.length, me = game.mine(set, 'Sen'), others = game.others(set), rows = [me].concat(others);
     var right = game.points(me), lead = game.verdict(rows, me.who), text = lead.text + '.';
     if (lead.name) text = [el('bdi', '', lead.name), ' ' + text];
-    if (!others.length) text = day ? 'Aynı soruları bir arkadaşına da sor.' : 'Şimdi sıra arkadaşında.';
+    if (!others.length) text = day ? 'Aynı soruları bir arkadaşına da sor.' : 'Arkadaşın kaç bilir? Aynı soruları ona gönder.';
     draw('result', [
       hero(right / count, [right > 0 && el('span', 'over', game.moonText(right, count)), game.score(right, count, 'n') + '.'], text,
         [marks(me), sending(others.length > 0)]),
@@ -464,7 +464,7 @@
         el('a', 'button', "WhatsApp'tan gönder", { href: 'https://wa.me/?text=' + encodeURIComponent(message()), target: '_blank', rel: 'noopener' });
       var other = button('word', 'Değiştir', ask);
       other.setAttribute('aria-label', 'Adını değiştir');
-      fill([first, button('plain', 'Kopyala', copy), el('p', '', ['Gönderen: ', el('bdi', '', store.name()), '\u00a0· ', other])], moved && first);
+      fill([first, button('plain', 'Kopyala', copy), el('p', '', ['Adın: ', el('bdi', '', store.name()), '\u00a0· ', other])], moved && first);
     }
 
     function ask() {

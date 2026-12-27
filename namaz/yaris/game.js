@@ -75,10 +75,10 @@
     return count + (right === count ? ' sorunun hepsini' : ' soruda ' + right) + ' bildi' + ending;
   }
 
-  // The result as a moon, lit as far as the share of right answers; '' when nothing is lit.
+  // The result as a moon, lit as far as the share of right answers. The words say that it is about them and not about the moon in
+  // the sky; '' when nothing is lit.
   function moonText(right, count) {
-    var part = right / count;
-    return !right ? '' : part < 0.35 ? 'Hilal' : part < 0.65 ? 'Yarım ay' : part < 1 ? 'Dolunaya az kaldı' : 'Dolunay';
+    return !right ? '' : right === count ? 'Dolunay' : right / count < 0.65 ? 'Bildikçe ay dolar' : 'Dolunaya ' + (count - right) + ' doğru kaldı';
   }
 
   // The first words after an answer; `pick` is its position in the file. They name the right one: on a small phone the page has
