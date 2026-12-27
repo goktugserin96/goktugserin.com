@@ -8,6 +8,8 @@
 - [Nöbetçi Eczane](https://goktugserin.com/eczane/) (Türkçe): Gece, pazar günü ya da bayramda açık eczane mi lazım? 81 ilin bugünkü nöbetçi eczaneleri haritada: adres, telefon, yol tarifi. iPhone için ücretsiz.
 - [Deprem Bildirimi TR](https://goktugserin.com/deprem/en/): Did the ground just shake in Türkiye? See where, how strong and how far away, from AFAD's data, and get an alert for your province. Free for iPhone.
 - [Deprem Bildirimi TR](https://goktugserin.com/deprem/) (Türkçe): Az önce sallandın mı? Son depremler haritada: yeri, büyüklüğü, derinliği, sana uzaklığı. İline yakın depremde telefonuna bildirim gelir. Ücretsiz.
+- [Steady String](https://goktugserin.com/steadystring/en/): Which string is which note? 47 tunings for guitar, bass, ukulele, violin, saz (bağlama), oud and cümbüş. Tap a string, hear it, match yours by ear.
+- [Steady String](https://goktugserin.com/steadystring/) (Türkçe): Hangi tel hangi nota? Gitar, bağlama (saz), ud, cümbüş, keman ve ukulele için 47 akort düzeni. Tele dokun, sesini duy, kendi telini aynı sese getir.
 - [Pearl Cove](https://goktugserin.com/sedefkoyu/en/): Feed your fish, watch them grow, scoop up the coins and chase off the creatures from the Rift. 24 levels, 9 fish, 12 helpers. Free and playable offline.
 - [Sedef Koyu](https://goktugserin.com/sedefkoyu/) (Türkçe): Balıklarını besle, büyüt, akçeleri topla, Yarık'tan çıkan yaratıkları kov. 24 bölüm, 9 balık, 12 yardımcı. İnternetsiz oynanan ücretsiz iPhone oyunu.
 - [Kesinti Takip](https://goktugserin.com/kesinti/en/): Is a power or water cut planned in your street in Türkiye? How to check, which number to call, and an iPhone app that warns you before it starts.
