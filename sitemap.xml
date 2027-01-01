@@ -6,7 +6,10 @@
   </url>
   <url>
     <loc>https://goktugserin.com/catyears/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/catyears/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/catyears/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/catyears/en/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/deprem/</loc>
@@ -94,6 +97,13 @@
     <loc>https://goktugserin.com/catyears/destek/</loc>
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/catyears/support/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/catyears/en/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/catyears/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/catyears/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/catyears/en/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/catyears/gizlilik/</loc>

@@ -8,6 +8,8 @@
 - [Nöbetçi Eczane](https://goktugserin.com/eczane/) (Türkçe): Gece, pazar günü ya da bayramda açık eczane mi lazım? 81 ilin bugünkü nöbetçi eczaneleri haritada: adres, telefon, yol tarifi. iPhone için ücretsiz.
 - [Deprem Bildirimi TR](https://goktugserin.com/deprem/en/): Did the ground just shake in Türkiye? See where, how strong and how far away, from AFAD's data, and get an alert for your province. Free for iPhone.
 - [Deprem Bildirimi TR](https://goktugserin.com/deprem/) (Türkçe): Az önce sallandın mı? Son depremler haritada: yeri, büyüklüğü, derinliği, sana uzaklığı. İline yakın depremde telefonuna bildirim gelir. Ücretsiz.
+- [Cat Years](https://goktugserin.com/catyears/en/): A kitten left at your door grows up on your phone, learns to trust you and writes a diary about you. Missed days do no harm. For iPhone, offline.
+- [Cat Years](https://goktugserin.com/catyears/) (Türkçe): Kapına bırakılan yavru kedi telefonunda büyür, sana alışır, akşamları günlüğüne seni yazar. Gelemediğin gün komşun bakar. iPhone için, internetsiz.
 - [Steady String](https://goktugserin.com/steadystring/en/): Which string is which note? 47 tunings for guitar, bass, ukulele, violin, saz (bağlama), oud and cümbüş. Tap a string, hear it, match yours by ear.
 - [Steady String](https://goktugserin.com/steadystring/) (Türkçe): Hangi tel hangi nota? Gitar, bağlama (saz), ud, cümbüş, keman ve ukulele için 47 akort düzeni. Tele dokun, sesini duy, kendi telini aynı sese getir.
 - [The Ad Guy](https://goktugserin.com/reklamdaki/en/): Why are mobile game ads nothing like the game, is that allowed, and where can you play the real thing? Fourteen games from ads in one free iPhone app.
