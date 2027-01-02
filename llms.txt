@@ -4,7 +4,7 @@
 
 - [Country Finder](https://goktugserin.com/ulkebul/en/): Find today's hidden country in six guesses: every guess tells you how far and which way. Flags, capitals, shapes and duels with friends. Free on iPhone.
 - [Country Finder](https://goktugserin.com/ulkebul/) (Türkçe): Bugünün gizli ülkesini altı tahminde bul: her tahminde uzaklık, yön ve ipucu. Bayraklar, başkentler, haritalar ve arkadaşınla düello. Ücretsiz iPhone oyunu.
-- [Nöbetçi Eczane](https://goktugserin.com/eczane/en/): At night, on Sundays and on holidays only duty pharmacies are open in Türkiye. How the system works, and an iPhone app that shows the nearest one.
+- [Nöbetçi Eczane](https://goktugserin.com/eczane/en/): At night, on Sundays and on holidays only duty pharmacies are open in Türkiye. How that works, and a free iPhone app in English that shows the nearest.
 - [Nöbetçi Eczane](https://goktugserin.com/eczane/) (Türkçe): Gece, pazar günü ya da bayramda açık eczane mi lazım? 81 ilin bugünkü nöbetçi eczaneleri haritada: adres, telefon, yol tarifi. iPhone için ücretsiz.
 - [Deprem Bildirimi TR](https://goktugserin.com/deprem/en/): Did the ground just shake in Türkiye? See where, how strong and how far away, from AFAD's data, and get an alert for your province. Free for iPhone.
 - [Deprem Bildirimi TR](https://goktugserin.com/deprem/) (Türkçe): Az önce sallandın mı? Son depremler haritada: yeri, büyüklüğü, derinliği, sana uzaklığı. İline yakın depremde telefonuna bildirim gelir. Ücretsiz.
