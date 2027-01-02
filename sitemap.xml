@@ -23,7 +23,9 @@
     <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/eczane/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/eczane/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/eczane/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://goktugserin.com/eczane/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://goktugserin.com/eczane/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/eczane/en/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/gezi/</loc>
@@ -128,11 +130,31 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/deprem/"/>
   </url>
   <url>
+    <loc>https://goktugserin.com/eczane/de/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/eczane/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/eczane/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://goktugserin.com/eczane/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://goktugserin.com/eczane/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/eczane/en/"/>
+  </url>
+  <url>
     <loc>https://goktugserin.com/eczane/en/</loc>
     <lastmod>2027-01-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/eczane/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/eczane/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/eczane/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://goktugserin.com/eczane/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://goktugserin.com/eczane/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/eczane/en/"/>
+  </url>
+  <url>
+    <loc>https://goktugserin.com/eczane/ru/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://goktugserin.com/eczane/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goktugserin.com/eczane/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://goktugserin.com/eczane/de/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://goktugserin.com/eczane/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://goktugserin.com/eczane/en/"/>
   </url>
   <url>
     <loc>https://goktugserin.com/gezi/abu-dabi/</loc>

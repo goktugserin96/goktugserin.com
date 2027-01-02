@@ -6,6 +6,8 @@
 - [Country Finder](https://goktugserin.com/ulkebul/) (Türkçe): Bugünün gizli ülkesini altı tahminde bul: her tahminde uzaklık, yön ve ipucu. Bayraklar, başkentler, haritalar ve arkadaşınla düello. Ücretsiz iPhone oyunu.
 - [Nöbetçi Eczane](https://goktugserin.com/eczane/en/): At night, on Sundays and on holidays only duty pharmacies are open in Türkiye. How that works, and a free iPhone app in English that shows the nearest.
 - [Nöbetçi Eczane](https://goktugserin.com/eczane/) (Türkçe): Gece, pazar günü ya da bayramda açık eczane mi lazım? 81 ilin bugünkü nöbetçi eczaneleri haritada: adres, telefon, yol tarifi. iPhone için ücretsiz.
+- [Notdienst-Apotheke Türkei](https://goktugserin.com/eczane/de/) (Deutsch): Notapotheke in der Türkei gesucht? So finden Sie nachts und sonntags eine offene Apotheke in Antalya, Side oder Alanya, und das sagen Sie im Taxi.
+- [Дежурная аптека: Турция](https://goktugserin.com/eczane/ru/) (Русский): Нужна аптека в Турции ночью? Как найти дежурную или круглосуточную аптеку в Анталии, Аланье и Кемере, что показать таксисту и куда звонить.
 - [Deprem Bildirimi TR](https://goktugserin.com/deprem/en/): Did the ground just shake in Türkiye? See where, how strong and how far away, from AFAD's data, and get an alert for your province. Free for iPhone.
 - [Deprem Bildirimi TR](https://goktugserin.com/deprem/) (Türkçe): Az önce sallandın mı? Son depremler haritada: yeri, büyüklüğü, derinliği, sana uzaklığı. İline yakın depremde telefonuna bildirim gelir. Ücretsiz.
 - [Cat Years](https://goktugserin.com/catyears/en/): A kitten left at your door grows up on your phone, learns to trust you and writes a diary about you. Missed days do no harm. For iPhone, offline.
